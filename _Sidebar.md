@@ -1,6 +1,7 @@
 * [home](https://github.com/njmanton/mcavennie/wiki/)
 * [app](https://github.com/njmanton/mcavennie/wiki/App)
 * [architecture](https://github.com/njmanton/mcavennie/wiki/Architecture)
+* [workflows](Common-Workflows)
 * [goalmine]()
 * [tipping]()
 * [killer]()
