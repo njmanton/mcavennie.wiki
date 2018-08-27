@@ -16,7 +16,7 @@ Teams have a country id and an englishleague flag (for Killer)
 
 ## Leagues
 
-Leagues have a country id. _Matches_ belong to _Leagues_ (unless the Match is only for Killer)
+Leagues represent the league/competition in which _Matches_ take place, and have a country id. _Matches_ belong to _Leagues_ (unless the Match is only for Killer)
 
 ## Users
 
